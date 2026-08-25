@@ -30,6 +30,26 @@
         "md5": "f3f7b0383316c7ef68a529f0f9ebc9a9"
     },
     {
+        "path": "2026-august-final-10-chill-and-pop",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/2026-august-final-10-chill-and-pop/index.html",
+        "type": "file",
+        "md5": "af6094e28f72b85acb2cdb74ab2b08d3"
+    },
+    {
+        "path": "2026-august-final-10-hinrg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/2026-august-final-10-hinrg/index.html",
+        "type": "file",
+        "md5": "2a50273ee7f9a5abfeb548c4ab717362"
+    },
+    {
         "path": "2026-eurovision-asia-fake",
         "type": "directory",
         "md5": false
@@ -197,7 +217,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/index.html",
         "type": "file",
-        "md5": "d18f6add35a889af9fe2cfe0d8786e9b"
+        "md5": "8d32839479ec157729a71397ccb9a073"
     },
     {
         "path": "authors/stanley-cat-the-cat/page",
@@ -212,22 +232,32 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/2/index.html",
         "type": "file",
-        "md5": "ee0e8a79b2f8c2748b3fac78bb484c23"
+        "md5": "72f0b00e592ca723b0e4a802963b46e2"
+    },
+    {
+        "path": "authors/stanley-cat-the-cat/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/stanley-cat-the-cat/page/3/index.html",
+        "type": "file",
+        "md5": "96d925ab310e2531fca619ee3fce34af"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "6c0acfa92b7807595b0175565962a2af"
+        "md5": "52f36d588a81957c4bf71c51bac4251b"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "16b2f0754c65068211dd142b6211d361"
+        "md5": "45f31f833c70006d2311c3243c8f4d8a"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "d58163fea60bdfc2aa23394af6c1816b"
+        "md5": "0731b796ba27fc57b562d63e17e0bfac"
     },
     {
         "path": "media",
@@ -717,7 +747,17 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "090f49ab3825d3d42bb9cbaff6d65aba"
+        "md5": "bf3f4fbb7e7c0ed4a3e8a15c320695a2"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "9e13737622e1896cf8e5ff514a3525c1"
     },
     {
         "path": "random-music-playlist",
@@ -747,7 +787,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "4b8bc4f735eee60f48a43df4c045bfb1"
+        "md5": "7017721dfcc2a9db9a420557300efaca"
     },
     {
         "path": "sitemap.xsl",
@@ -823,6 +863,16 @@
         "path": "/tags/index.html",
         "type": "file",
         "md5": "02a7cc7fa526f5c32c579fedb604de19"
+    },
+    {
+        "path": "template",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/template/index.html",
+        "type": "file",
+        "md5": "74a0c3c77d02b4a2887b93001835c76c"
     },
     {
         "path": "w-ai-l-of-shame-ai-songs-and-artists",

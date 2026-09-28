@@ -7,7 +7,7 @@
     {
         "path": "/2026-06-june-listicle/index.html",
         "type": "file",
-        "md5": "88b86bba5e666504eaffc2a4776eecfc"
+        "md5": "3ec50031af14a649b1f1bc79eacd069d"
     },
     {
         "path": "2026-07-july-final-10-and-runners-up",
@@ -17,7 +17,17 @@
     {
         "path": "/2026-07-july-final-10-and-runners-up/index.html",
         "type": "file",
-        "md5": "3fbf0ad50dfe6232daaaf0d2a0031379"
+        "md5": "56a03d205eeb3853a42567e6ac8091c2"
+    },
+    {
+        "path": "2026-09-september-final-10-and-runners-up",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/2026-09-september-final-10-and-runners-up/index.html",
+        "type": "file",
+        "md5": "6173de3854b2326b245b3b6901e8c9c1"
     },
     {
         "path": "2026-april-stanleys-music-listicle",
@@ -27,7 +37,7 @@
     {
         "path": "/2026-april-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "f3f7b0383316c7ef68a529f0f9ebc9a9"
+        "md5": "adc71274b4a202be0407e186e4404641"
     },
     {
         "path": "2026-august-final-10-chill-and-pop",
@@ -37,7 +47,7 @@
     {
         "path": "/2026-august-final-10-chill-and-pop/index.html",
         "type": "file",
-        "md5": "af6094e28f72b85acb2cdb74ab2b08d3"
+        "md5": "621ac416e9c9c5b1267dc932e79148bd"
     },
     {
         "path": "2026-august-final-10-hinrg",
@@ -47,7 +57,7 @@
     {
         "path": "/2026-august-final-10-hinrg/index.html",
         "type": "file",
-        "md5": "2a50273ee7f9a5abfeb548c4ab717362"
+        "md5": "96394f5fd8916b311d17d2975f5d3214"
     },
     {
         "path": "2026-eurovision-asia-fake",
@@ -57,7 +67,7 @@
     {
         "path": "/2026-eurovision-asia-fake/index.html",
         "type": "file",
-        "md5": "d0c0364592bad1c134a96b8212bd46fe"
+        "md5": "f3877a602091c1c2abd74d3077d69d30"
     },
     {
         "path": "2026-feb-stanleys-music-listicle",
@@ -67,7 +77,7 @@
     {
         "path": "/2026-feb-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "e00595c6f755a59a88177f1e5de7a80f"
+        "md5": "aa344b16158f8dc0ee7b5daf826c9e2f"
     },
     {
         "path": "2026-march-listicle",
@@ -77,7 +87,7 @@
     {
         "path": "/2026-march-listicle/index.html",
         "type": "file",
-        "md5": "a425b8ed3cfc48da5573392701760376"
+        "md5": "c7fa62a4ec9c18e8e6804c869d305a5e"
     },
     {
         "path": "2026-may-stanleys-music-listicle",
@@ -87,12 +97,12 @@
     {
         "path": "/2026-may-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "f6b33a39a986abe1cd0602fb7ba4df0b"
+        "md5": "62ac3c8b7496aedceff5da90be60e42c"
     },
     {
         "path": "404.html",
         "type": "file",
-        "md5": "9844338b48ffbc36939fcba38157c08d"
+        "md5": "fad6b009893feb08ffb64122c77c1aba"
     },
     {
         "path": "about-stanley",
@@ -102,7 +112,7 @@
     {
         "path": "/about-stanley/index.html",
         "type": "file",
-        "md5": "37707f7739a911e3d53d3f4cac69ea63"
+        "md5": "0a76e8a5617dae87034c37e1f8287d64"
     },
     {
         "path": "assets",
@@ -217,7 +227,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/index.html",
         "type": "file",
-        "md5": "8d32839479ec157729a71397ccb9a073"
+        "md5": "d82827bfa4f58b2bc5f175bd3f5640a3"
     },
     {
         "path": "authors/stanley-cat-the-cat/page",
@@ -232,7 +242,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/2/index.html",
         "type": "file",
-        "md5": "72f0b00e592ca723b0e4a802963b46e2"
+        "md5": "f1fb9497c923c8a992da5807a884ccc4"
     },
     {
         "path": "authors/stanley-cat-the-cat/page/3",
@@ -242,22 +252,22 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/3/index.html",
         "type": "file",
-        "md5": "96d925ab310e2531fca619ee3fce34af"
+        "md5": "e329b90a58d962e97399ccd4541847a4"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "52f36d588a81957c4bf71c51bac4251b"
+        "md5": "9700e3fe99e6d126711da65979b0e1b1"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "45f31f833c70006d2311c3243c8f4d8a"
+        "md5": "23ec1013d31312f14a379e0c62311407"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "0731b796ba27fc57b562d63e17e0bfac"
+        "md5": "03920f6156bcd43e666d9ed8dfaf4d9e"
     },
     {
         "path": "media",
@@ -732,7 +742,7 @@
     {
         "path": "/metal-and-rock-playlist/index.html",
         "type": "file",
-        "md5": "bdb49dcba8407602c42c3d9e638d1dd3"
+        "md5": "c01e018d7db60a0fd78a05799dd181e4"
     },
     {
         "path": "page",
@@ -747,7 +757,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "bf3f4fbb7e7c0ed4a3e8a15c320695a2"
+        "md5": "17c5172617b6a3bb2c96a78b67d581c6"
     },
     {
         "path": "page/3",
@@ -757,7 +767,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "9e13737622e1896cf8e5ff514a3525c1"
+        "md5": "2cd70280616b14832d96661eb4338ec7"
     },
     {
         "path": "random-music-playlist",
@@ -767,7 +777,7 @@
     {
         "path": "/random-music-playlist/index.html",
         "type": "file",
-        "md5": "d7ae80ba25e727b59cb106bfa63d4c63"
+        "md5": "809c015cb4b19be4ba9226d61b35ae09"
     },
     {
         "path": "robots.txt",
@@ -782,12 +792,12 @@
     {
         "path": "/rules-and-faq-for-you/index.html",
         "type": "file",
-        "md5": "5ea7e4c30af1be899c810c13bce8e5b9"
+        "md5": "2d6c9db85bb31f2acdfd1caf7e83e517"
     },
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "7017721dfcc2a9db9a420557300efaca"
+        "md5": "55f4279b2cdcd7b8a245910df0256ccf"
     },
     {
         "path": "sitemap.xsl",
@@ -802,7 +812,7 @@
     {
         "path": "/south-east-asian-rock-and-metal-playlist/index.html",
         "type": "file",
-        "md5": "c5ddec7f764a97ddfd73e440d700a323"
+        "md5": "88ccb16cc24c38a36174085e9551fa63"
     },
     {
         "path": "stanley-christmas-soundtrack",
@@ -812,7 +822,7 @@
     {
         "path": "/stanley-christmas-soundtrack/index.html",
         "type": "file",
-        "md5": "067e88e2072a42daab37763f9e8837f6"
+        "md5": "dcffddad5dce428077f9b2ab642ac434"
     },
     {
         "path": "stanleys-end-of-year-top-songs",
@@ -822,7 +832,7 @@
     {
         "path": "/stanleys-end-of-year-top-songs/index.html",
         "type": "file",
-        "md5": "42149ce8964a3d83ea21c859d45bc98c"
+        "md5": "06d2ce851a3ddb98a2e4cb4c439eae39"
     },
     {
         "path": "stanleys-list-of-near-purrfect-b-movies",
@@ -832,7 +842,7 @@
     {
         "path": "/stanleys-list-of-near-purrfect-b-movies/index.html",
         "type": "file",
-        "md5": "42d742a78ff700091999d79b622aac6d"
+        "md5": "4e448c52e468d2fa59cc5d2a458b01ad"
     },
     {
         "path": "stanleys-music-listicle-2025-nyaavember-edition",
@@ -842,7 +852,7 @@
     {
         "path": "/stanleys-music-listicle-2025-nyaavember-edition/index.html",
         "type": "file",
-        "md5": "6a2e977a959651d78d24a5c21c274e4b"
+        "md5": "1d03c9ecf7c3fa61054227ff7a204780"
     },
     {
         "path": "stanleys-music-listicle-2026-jan",
@@ -852,7 +862,7 @@
     {
         "path": "/stanleys-music-listicle-2026-jan/index.html",
         "type": "file",
-        "md5": "b92605da7831f091e6cfe70e349d169b"
+        "md5": "c415acab1ac27dc9602414f7e15c1390"
     },
     {
         "path": "tags",
@@ -862,7 +872,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "02a7cc7fa526f5c32c579fedb604de19"
+        "md5": "6f2165060e1531e741670ce9f94cc666"
     },
     {
         "path": "template",
@@ -872,7 +882,7 @@
     {
         "path": "/template/index.html",
         "type": "file",
-        "md5": "74a0c3c77d02b4a2887b93001835c76c"
+        "md5": "6c9458c5269a5657ae8621038fac957c"
     },
     {
         "path": "w-ai-l-of-shame-ai-songs-and-artists",
@@ -882,6 +892,6 @@
     {
         "path": "/w-ai-l-of-shame-ai-songs-and-artists/index.html",
         "type": "file",
-        "md5": "bc4f9c3b320f250e2999154ae46339d7"
+        "md5": "1ec02b18376173d14b3448ae7c6c2cd7"
     }
 ]

@@ -7,7 +7,7 @@
     {
         "path": "/2026-06-june-listicle/index.html",
         "type": "file",
-        "md5": "3ec50031af14a649b1f1bc79eacd069d"
+        "md5": "2361d9715cd46c6c8214fb4def107de2"
     },
     {
         "path": "2026-07-july-final-10-and-runners-up",
@@ -17,7 +17,7 @@
     {
         "path": "/2026-07-july-final-10-and-runners-up/index.html",
         "type": "file",
-        "md5": "56a03d205eeb3853a42567e6ac8091c2"
+        "md5": "648b9314af08defa10e9d73e86eb150f"
     },
     {
         "path": "2026-09-september-final-10-and-runners-up",
@@ -27,7 +27,17 @@
     {
         "path": "/2026-09-september-final-10-and-runners-up/index.html",
         "type": "file",
-        "md5": "6173de3854b2326b245b3b6901e8c9c1"
+        "md5": "78f585af8196e1075d559aed9fe50fa7"
+    },
+    {
+        "path": "2026-10-october-final-10-and-runners-up",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/2026-10-october-final-10-and-runners-up/index.html",
+        "type": "file",
+        "md5": "8217fc1ac22f56f33553de8077c676ab"
     },
     {
         "path": "2026-april-stanleys-music-listicle",
@@ -37,7 +47,7 @@
     {
         "path": "/2026-april-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "adc71274b4a202be0407e186e4404641"
+        "md5": "2a6a375889eca3129a7b2e5949a379ba"
     },
     {
         "path": "2026-august-final-10-chill-and-pop",
@@ -47,7 +57,7 @@
     {
         "path": "/2026-august-final-10-chill-and-pop/index.html",
         "type": "file",
-        "md5": "621ac416e9c9c5b1267dc932e79148bd"
+        "md5": "6fb7adc11fc10ac4a1b4664304f5b8e1"
     },
     {
         "path": "2026-august-final-10-hinrg",
@@ -57,7 +67,7 @@
     {
         "path": "/2026-august-final-10-hinrg/index.html",
         "type": "file",
-        "md5": "96394f5fd8916b311d17d2975f5d3214"
+        "md5": "eb00b3c2c75bd8b160236c174b0f1e43"
     },
     {
         "path": "2026-eurovision-asia-fake",
@@ -67,7 +77,7 @@
     {
         "path": "/2026-eurovision-asia-fake/index.html",
         "type": "file",
-        "md5": "f3877a602091c1c2abd74d3077d69d30"
+        "md5": "7914024190aeeef557e38f4a9d828fab"
     },
     {
         "path": "2026-feb-stanleys-music-listicle",
@@ -77,7 +87,7 @@
     {
         "path": "/2026-feb-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "aa344b16158f8dc0ee7b5daf826c9e2f"
+        "md5": "5d7ee7c45bc5e5990d0acc617273918a"
     },
     {
         "path": "2026-march-listicle",
@@ -87,7 +97,7 @@
     {
         "path": "/2026-march-listicle/index.html",
         "type": "file",
-        "md5": "c7fa62a4ec9c18e8e6804c869d305a5e"
+        "md5": "157f69aaf2a49e9808f16b9d9938bc3b"
     },
     {
         "path": "2026-may-stanleys-music-listicle",
@@ -97,12 +107,12 @@
     {
         "path": "/2026-may-stanleys-music-listicle/index.html",
         "type": "file",
-        "md5": "62ac3c8b7496aedceff5da90be60e42c"
+        "md5": "d32e671ccdf2f3db6284af99695c02c5"
     },
     {
         "path": "404.html",
         "type": "file",
-        "md5": "fad6b009893feb08ffb64122c77c1aba"
+        "md5": "ddeb1ce2c59710c346faaf7e25d3703b"
     },
     {
         "path": "about-stanley",
@@ -112,7 +122,7 @@
     {
         "path": "/about-stanley/index.html",
         "type": "file",
-        "md5": "0a76e8a5617dae87034c37e1f8287d64"
+        "md5": "62248b706b73f2ea3f2d07a57f2b7073"
     },
     {
         "path": "assets",
@@ -137,7 +147,7 @@
     {
         "path": "/assets/css/style.css",
         "type": "file",
-        "md5": "16e859e3f7fef04941bff974b77530c6"
+        "md5": "7887948af7b973f4f8f8ccb9976050e8"
     },
     {
         "path": "assets/dynamic",
@@ -227,7 +237,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/index.html",
         "type": "file",
-        "md5": "d82827bfa4f58b2bc5f175bd3f5640a3"
+        "md5": "47d1a502d3f9b42e074005e3354fc7f6"
     },
     {
         "path": "authors/stanley-cat-the-cat/page",
@@ -242,7 +252,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/2/index.html",
         "type": "file",
-        "md5": "f1fb9497c923c8a992da5807a884ccc4"
+        "md5": "0913fe499848ea6fc37ccc9565e3217e"
     },
     {
         "path": "authors/stanley-cat-the-cat/page/3",
@@ -252,22 +262,22 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/3/index.html",
         "type": "file",
-        "md5": "e329b90a58d962e97399ccd4541847a4"
+        "md5": "42f09cc8dd9e04bc09db454c9ed25af6"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "9700e3fe99e6d126711da65979b0e1b1"
+        "md5": "d63324f37e6030e2d4afaadfe1dcc980"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "23ec1013d31312f14a379e0c62311407"
+        "md5": "fe036a5f2285f6315087992331e2daf2"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "03920f6156bcd43e666d9ed8dfaf4d9e"
+        "md5": "db90ea9375748e1ce0899e98e8c873d7"
     },
     {
         "path": "media",
@@ -560,6 +570,41 @@
         "md5": "f9c64668d92bd9ea7cf4da78a288d3dc"
     },
     {
+        "path": "media/posts/23",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/article-2366576-16AA27E3000005DC-238_634x430.jpg",
+        "type": "file",
+        "md5": "be127b9b8ffd5111bd8a9472eb38d2b0"
+    },
+    {
+        "path": "media/posts/23/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/responsive/article-2366576-16AA27E3000005DC-238_634x430-md.jpg",
+        "type": "file",
+        "md5": "05dbeaab84bc7333a70b2b3a9f021ffa"
+    },
+    {
+        "path": "/media/posts/23/responsive/article-2366576-16AA27E3000005DC-238_634x430-sm.jpg",
+        "type": "file",
+        "md5": "e5cff41f718755c8e5ed025b2bf58f4f"
+    },
+    {
+        "path": "/media/posts/23/responsive/article-2366576-16AA27E3000005DC-238_634x430-xl.jpg",
+        "type": "file",
+        "md5": "05dbeaab84bc7333a70b2b3a9f021ffa"
+    },
+    {
+        "path": "/media/posts/23/responsive/article-2366576-16AA27E3000005DC-238_634x430-xs.jpg",
+        "type": "file",
+        "md5": "64f8ab6afee9a1df620f5e1f5a994f6d"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -742,7 +787,7 @@
     {
         "path": "/metal-and-rock-playlist/index.html",
         "type": "file",
-        "md5": "c01e018d7db60a0fd78a05799dd181e4"
+        "md5": "d3555c12404e67ec28dd8b96af23fc38"
     },
     {
         "path": "page",
@@ -757,7 +802,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "17c5172617b6a3bb2c96a78b67d581c6"
+        "md5": "1c97696cd00450c471ff508596726840"
     },
     {
         "path": "page/3",
@@ -767,7 +812,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "2cd70280616b14832d96661eb4338ec7"
+        "md5": "e2e72980dfb8b1f88000ed5dfd2c4913"
     },
     {
         "path": "random-music-playlist",
@@ -777,7 +822,7 @@
     {
         "path": "/random-music-playlist/index.html",
         "type": "file",
-        "md5": "809c015cb4b19be4ba9226d61b35ae09"
+        "md5": "0b0848d4d71d4807da229d6c7d698b8d"
     },
     {
         "path": "robots.txt",
@@ -792,12 +837,12 @@
     {
         "path": "/rules-and-faq-for-you/index.html",
         "type": "file",
-        "md5": "2d6c9db85bb31f2acdfd1caf7e83e517"
+        "md5": "1362f4ad286691c68f0d5573caf8f8fa"
     },
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "55f4279b2cdcd7b8a245910df0256ccf"
+        "md5": "ffa418fa32fb11e0185b48c08dd843a8"
     },
     {
         "path": "sitemap.xsl",
@@ -812,7 +857,7 @@
     {
         "path": "/south-east-asian-rock-and-metal-playlist/index.html",
         "type": "file",
-        "md5": "88ccb16cc24c38a36174085e9551fa63"
+        "md5": "c09a198bdbe56300bf68031ff4870b18"
     },
     {
         "path": "stanley-christmas-soundtrack",
@@ -822,7 +867,7 @@
     {
         "path": "/stanley-christmas-soundtrack/index.html",
         "type": "file",
-        "md5": "dcffddad5dce428077f9b2ab642ac434"
+        "md5": "c7aa1d048ce9170ac38cc21d52fd0bd9"
     },
     {
         "path": "stanleys-end-of-year-top-songs",
@@ -832,7 +877,7 @@
     {
         "path": "/stanleys-end-of-year-top-songs/index.html",
         "type": "file",
-        "md5": "06d2ce851a3ddb98a2e4cb4c439eae39"
+        "md5": "9dd3bc1cdb507f11df12a733c11d0c09"
     },
     {
         "path": "stanleys-list-of-near-purrfect-b-movies",
@@ -842,7 +887,7 @@
     {
         "path": "/stanleys-list-of-near-purrfect-b-movies/index.html",
         "type": "file",
-        "md5": "4e448c52e468d2fa59cc5d2a458b01ad"
+        "md5": "4b393f039d005bf55d338373ad5b0a85"
     },
     {
         "path": "stanleys-music-listicle-2025-nyaavember-edition",
@@ -852,7 +897,7 @@
     {
         "path": "/stanleys-music-listicle-2025-nyaavember-edition/index.html",
         "type": "file",
-        "md5": "1d03c9ecf7c3fa61054227ff7a204780"
+        "md5": "0e3cade27afa27c2c78b963654af6b70"
     },
     {
         "path": "stanleys-music-listicle-2026-jan",
@@ -862,7 +907,7 @@
     {
         "path": "/stanleys-music-listicle-2026-jan/index.html",
         "type": "file",
-        "md5": "c415acab1ac27dc9602414f7e15c1390"
+        "md5": "58214e20b69d4481a036cb853ac55eaf"
     },
     {
         "path": "tags",
@@ -872,7 +917,7 @@
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "6f2165060e1531e741670ce9f94cc666"
+        "md5": "9014ed432ed16637dd7bba5a2491ad08"
     },
     {
         "path": "template",
@@ -882,7 +927,7 @@
     {
         "path": "/template/index.html",
         "type": "file",
-        "md5": "6c9458c5269a5657ae8621038fac957c"
+        "md5": "612a0fb76b1ba74df499c78fae5e8a7f"
     },
     {
         "path": "w-ai-l-of-shame-ai-songs-and-artists",
@@ -892,6 +937,6 @@
     {
         "path": "/w-ai-l-of-shame-ai-songs-and-artists/index.html",
         "type": "file",
-        "md5": "1ec02b18376173d14b3448ae7c6c2cd7"
+        "md5": "ef6d8cac4359ad671155d009368a2bc1"
     }
 ]

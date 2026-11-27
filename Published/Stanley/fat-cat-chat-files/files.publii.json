@@ -40,6 +40,16 @@
         "md5": "8217fc1ac22f56f33553de8077c676ab"
     },
     {
+        "path": "2026-11-nov-final-10-and-runners-up",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/2026-11-nov-final-10-and-runners-up/index.html",
+        "type": "file",
+        "md5": "72ad31277cb409b314a5dd3c5e3b372e"
+    },
+    {
         "path": "2026-april-stanleys-music-listicle",
         "type": "directory",
         "md5": false
@@ -237,7 +247,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/index.html",
         "type": "file",
-        "md5": "47d1a502d3f9b42e074005e3354fc7f6"
+        "md5": "edd65ab645e535484fde2f6b2b4e9425"
     },
     {
         "path": "authors/stanley-cat-the-cat/page",
@@ -252,7 +262,7 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/2/index.html",
         "type": "file",
-        "md5": "0913fe499848ea6fc37ccc9565e3217e"
+        "md5": "11ff9eb0b042b054136218f467f4644a"
     },
     {
         "path": "authors/stanley-cat-the-cat/page/3",
@@ -262,22 +272,22 @@
     {
         "path": "/authors/stanley-cat-the-cat/page/3/index.html",
         "type": "file",
-        "md5": "42f09cc8dd9e04bc09db454c9ed25af6"
+        "md5": "cc44eac2a0356ec6ecb8b8a5f1c711b1"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "d63324f37e6030e2d4afaadfe1dcc980"
+        "md5": "4cfa65c25fc35645e913198d36a1719f"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "fe036a5f2285f6315087992331e2daf2"
+        "md5": "530fd741db94fb56fd1880b08794bb52"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "db90ea9375748e1ce0899e98e8c873d7"
+        "md5": "1bb27d0a6087e5f19f17a6ca5757090e"
     },
     {
         "path": "media",
@@ -605,6 +615,41 @@
         "md5": "64f8ab6afee9a1df620f5e1f5a994f6d"
     },
     {
+        "path": "media/posts/24",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/dancing.jpg",
+        "type": "file",
+        "md5": "1d40c8b9ac714fda89d115975615a02b"
+    },
+    {
+        "path": "media/posts/24/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/responsive/dancing-md.jpg",
+        "type": "file",
+        "md5": "42e408a21bd8450b73ee63acdcd7e736"
+    },
+    {
+        "path": "/media/posts/24/responsive/dancing-sm.jpg",
+        "type": "file",
+        "md5": "1879d12d8b94f61267fb241d38c707e9"
+    },
+    {
+        "path": "/media/posts/24/responsive/dancing-xl.jpg",
+        "type": "file",
+        "md5": "a2c54e9d0431194ea2f085020da590fe"
+    },
+    {
+        "path": "/media/posts/24/responsive/dancing-xs.jpg",
+        "type": "file",
+        "md5": "a54d1e1d5cfe3fabb63f3017df42f07d"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -802,7 +847,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "1c97696cd00450c471ff508596726840"
+        "md5": "b52698fe2bed698d8162dda8c20cc781"
     },
     {
         "path": "page/3",
@@ -812,7 +857,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "e2e72980dfb8b1f88000ed5dfd2c4913"
+        "md5": "737f02b01b9a56c64d5ca6da2f052648"
     },
     {
         "path": "random-music-playlist",
@@ -842,7 +887,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "ffa418fa32fb11e0185b48c08dd843a8"
+        "md5": "46dd2f7dc0b64ee20456f0e7e54cc56d"
     },
     {
         "path": "sitemap.xsl",
@@ -927,7 +972,7 @@
     {
         "path": "/template/index.html",
         "type": "file",
-        "md5": "612a0fb76b1ba74df499c78fae5e8a7f"
+        "md5": "fff78c6b90399ff343e28df3bd76437c"
     },
     {
         "path": "w-ai-l-of-shame-ai-songs-and-artists",
